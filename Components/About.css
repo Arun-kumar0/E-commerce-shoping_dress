@@ -1,0 +1,174 @@
+/* Background Image */
+#about-image {
+    width: 100vw;
+    height: 100vh;
+    object-fit: cover;
+}
+
+/* Main Container */
+#about-container {
+    position: relative;
+    text-align: center;
+    color: white;
+}
+
+/* Navigation Left */
+#about-firstnav {
+    color: darkgray;
+    position: absolute;
+    top: 8px;
+    left: 15px;
+    font-weight: 600;
+}
+
+/* Navigation Middle */
+#about-middle {
+    position: absolute;
+    top: 8px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 20px;
+    list-style-type: none;
+}
+
+#about-middle li a {
+    text-decoration: none;
+    color: rgba(247, 6, 42, 0.985);
+}
+
+#about-middle li a:hover {
+    color: rgb(6, 253, 39);
+    transition: 1s;
+}
+
+/* Navigation Right */
+#about-last {
+    position: absolute;
+    top: 8px;
+    right: 30px;
+    display: flex;
+    gap: 20px;
+    list-style-type: none;
+}
+
+#about-last li a {
+    text-decoration: none;
+    color: rgba(247, 6, 42, 0.985);
+}
+
+#about-last li a:hover {
+    color: rgb(6, 253, 39);
+    transition: 1s;
+}
+
+/* Header Gradient Text */
+#abouts-header {
+    position: absolute;
+    background: linear-gradient(to right, red, blue);
+    -webkit-background-clip: text;
+    color: transparent;
+    top: 10%;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+/* About Small Header */
+#about-header {
+    position: absolute;
+    top: 20%;
+    left: 10%;
+}
+
+/* Gradient Paragraph Title */
+#about-para1 {
+    background: linear-gradient(to right, red, green);
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+/* About Paragraph */
+#about-para {
+    position: absolute;
+    top: 30%;
+    left: 10%;
+    width: 40%;
+    text-align: justify;
+    line-height: 1.5;
+    font-size: 18px;
+    letter-spacing: 0.5px;
+    word-spacing: 0.5px;
+    color: #333;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* About Right Image */
+#about-rightimg {
+    position: absolute;
+    width: 30%;
+    height: auto;
+    top: 25%;
+    right: 10%;
+    border-radius: 10%;
+}
+
+
+/* ========================================= */
+/*           MOBILE RESPONSIVE CSS           */
+/* ========================================= */
+@media (max-width: 768px) {
+
+    /* Middle Navigation Center */
+    #about-middle {
+        top: 50px;
+        left: 50%;
+        transform: translateX(-50%);
+    }
+
+    /* About Header */
+    #about-header {
+        top: 20%;
+        left: 5%;
+        text-align: center;
+        width: 90%;
+    }
+
+    /* Paragraph full width on mobile */
+    #about-para {
+        position: static;
+        margin: 20px auto;
+        width: 90%;
+        text-align: left;
+    }
+
+    /* Right side image moved down */
+    #about-rightimg {
+        position: static;
+        margin: 20px auto;
+        width: 80%;
+        display: block;
+    }
+
+    /* Background image auto height */
+    #about-image {
+        height: auto;
+    }
+
+    /* Adjust headers */
+    #abouts-header {
+        position: static;
+        margin-top: 120px;
+    }
+}
+
+/* SMALL MOBILE */
+@media (max-width: 480px) {
+    #about-para {
+        font-size: 16px;
+        line-height: 1.4;
+    }
+
+    #about-rightimg {
+        width: 90%;
+    }
+}

@@ -1,0 +1,165 @@
+#contact-container{
+    background: linear-gradient(to right, rgb(128, 238, 141), rgb(79, 244, 50));
+    width: 98.5vw;
+    min-height: 98vh;
+}
+#contact-nav{
+    display: flex;
+}
+#contant-firstnav span{
+    color: white
+}
+
+#contant-middle{
+    display: flex;
+    list-style-type: none;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+    flex: 1;
+
+}
+#contant-middle li a{
+    text-decoration: none;
+    color: white;
+
+}
+
+#contant-last{
+    display: flex;
+    list-style-type: none;
+    gap: 20px;
+    text-align: center;
+    margin-right: 20px;
+    justify-content: center;
+}
+#contant-last li a{
+    text-decoration: none;
+    color: white;
+}
+
+/* Full page background */
+#contact-container1 {
+  width: 100vw;
+  min-height: 70vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+/* White box like login form */
+#contact-box {
+  width: 350px;
+  padding: 40px;
+  background: white;
+  border-radius: 15px;
+  border: 2px solid #41d438;       /* border effect */
+  box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.1);  /* shadow effect */
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+
+}
+
+/* Title */
+#contact-box h2 {
+  text-align: center;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+/* Inputs & textarea */
+#contact-box input,
+#contact-box textarea {
+  border: 2px solid #45e53b;
+  padding: 12px;
+  border-radius: 10px;
+  font-size: 16px;
+  transition: 0.3s ease;
+  text-align: center;
+  justify-content: center;
+  margin-top: 10px;
+  width: 50vh;
+}
+
+/* Focus effect like sign-in form */
+#contact-box input:focus,
+#contact-box textarea:focus {
+  border-color: #128816;
+  outline: none;
+  box-shadow: 0px 0px 8px #8df59a;
+}
+
+/* Button */
+#contact-box button {
+  border: none;
+  padding: 12px;
+  background: #41d438;
+  color: white;
+  border-radius: 10px;
+  font-size: 18px;
+  cursor: pointer;
+  transition: 0.3s ease;
+  margin-left: 100px;
+  margin-top: 10px;
+
+}
+
+/* Button hover effect */
+#contact-box button:hover {
+  background: #1e9a19;
+}
+
+/* Popup background */
+.popup {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(0,0,0,0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  backdrop-filter: blur(2px);
+}
+
+/* Popup box */
+.popup-box {
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  width: 300px;
+  text-align: center;
+  animation: popupScale 0.3s ease;
+  border: 2px solid #41d438;
+  box-shadow: 0px 8px 20px rgba(0,0,0,0.3);
+}
+
+/* popup animation */
+@keyframes popupScale {
+  0% { transform: scale(0.5); opacity: 0; }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+.popup-box h3 {
+  color: #1e9a19;
+  margin-bottom: 10px;
+}
+
+.popup-box button {
+  margin-top: 15px;
+  padding: 10px 20px;
+  background: #41d438;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.popup-box button:hover {
+  background: #1e9a19;
+}
+
