@@ -6,7 +6,7 @@ import About from '../Components/About'
 import Contact from '../Components/Contact'
 import Shopping from '../Components/Shopping'
 import Signin from '../Components/Signin'
-import Login from '../Components/login'
+import Login from '../Components/Login'
 import Forgetpassword from '../Components/Forgetpassword'
 
 import { BrowserRouter as Router, Routes, Route, Link } from "react-router-dom";
