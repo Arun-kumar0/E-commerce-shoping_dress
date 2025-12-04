@@ -5,7 +5,7 @@ import Home from '../Components/Home'
 import About from '../Components/About'
 import Contact from '../Components/Contact'
 import Shopping from '../Components/Shopping'
-import Signin from '../Components/signin'
+import Signin from '../Components/Signin'
 import Login from '../Components/login'
 import Forgetpassword from '../Components/Forgetpassword'
 
