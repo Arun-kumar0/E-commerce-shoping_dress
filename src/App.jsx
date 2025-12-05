@@ -1,13 +1,12 @@
 import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from '/vite.svg'
-import Home from '../Components/Home'
-import About from '../Components/About'
-import Contact from '../Components/Contact'
-import Shopping from '../Components/Shopping'
-import Signin from '../Components/Signin'
-import Login from '../Components/Login'
-import Forgetpassword from '../Components/Forgetpassword'
+import Home from '../e-commerce/Components/Home'
+import About from '../e-commerce/Components/About'
+import Contact from '../e-commerce/Components/Contact'
+import Shopping from '../e-commerce/Components/Shopping'
+import Signin from '../e-commerce/Components/Signin'
+import Login from '../e-commerce/Components/Login'
+import Forgetpassword from '../e-commerce/Components/Forgetpassword'
+
 
 import { BrowserRouter as Router, Routes, Route, Link } from "react-router-dom";
 
