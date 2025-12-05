@@ -1,26 +1,34 @@
+/*BASE (DESKTOP) */
 #root {
-  margin: 0px;
-  padding: 0px;
+  margin: 0;
+  padding: 0;
 }
+
 #background-image{
   width: 100%;
   height: 100%;
 }
+
 #kart{
   color: rgb(238, 5, 5);
 }
+
 #container{
   position: relative;
   text-align: center;
   color: white;
 }
+
+/* LEFT NAV */
 #firstnav{
   color: darkgray;
   position: absolute;
   top: 8px;
   left: 15px;
-  font-weight: 600px;
+  font-weight: 600;
 }
+
+/* CENTER NAV */
 #middle {
   position: absolute;
   top: 8px;
@@ -39,6 +47,8 @@
   color: red;
   transition: 1s;
 }
+
+/* RIGHT NAV */
 #last {
   position: absolute;
   top: 8px;
@@ -57,30 +67,37 @@
   color: red;
   transition: 1s;
 }
+
+/* HOME CONTENT */
 #content{
   position: absolute;
   top: 20%;
-  left:50px;
+  left: 50px;
 }
+
 #parafront{
   font-weight: 800;
   font-size: 50px;
   color: rgba(165, 8, 8, 0.516);
 }
+
 #parafront1{
   font-weight: 600;
-  color: rgba(201, 189, 189,20);
+  color: rgba(201, 189, 189, 20);
   font-size: 25px;
 }
+
+/* FOOTER */
 footer{
   background-color: rgb(4, 0, 0);
   color: rgba(201, 189, 189, 20);
   padding-left: 45px;
+}
 
-} 
 #store{
   display: flex;
 }
+
 #icons img{
   width: 30px;
   height: 30px;

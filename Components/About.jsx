@@ -6,7 +6,7 @@ const About = () => {
   return (
     <div>
       <div id='about-container'>
-        <img src="image/aboutbackground.jpg" alt="background image" id='about-image'/>
+        <img src="/image/aboutbackground.jpg" alt="background image" id='about-image'/>
 
 
         <div id='about-firstnav'>

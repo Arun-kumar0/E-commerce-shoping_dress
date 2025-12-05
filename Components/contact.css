@@ -163,3 +163,38 @@
   background: #1e9a19;
 }
 
+/* Mobile vew*/
+@media (max-width: 480px) {
+
+    #contact-nav {
+        flex-direction: column;
+        text-align: center;
+        gap: 12px;
+    }
+
+    #contant-middle {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    #contant-last {
+        flex-direction: column;
+        gap: 10px;
+        margin-right: 0;
+    }
+
+    #contact-box {
+        width: 90%;
+        padding: 25px;
+    }
+
+    #contact-box input,
+    #contact-box textarea {
+        font-size: 15px;
+        padding: 10px;
+    }
+
+    #contact-box button {
+        width: 100%;
+    }
+}
