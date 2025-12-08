@@ -17,10 +17,10 @@ const About = () => {
           <Link to="/">Home</Link>
         </li >
         <li className='middle'>
-          <Link to="/Shopping">Shopping</Link>
+          <Link to="/shopping">Shopping</Link>
         </li>
         <li className='middle'>
-          <Link to="/About">About</Link>
+          <Link to="/about">About</Link>
         </li>
         <li className='middle'>
           <Link to="/contact">Contact Us</Link>

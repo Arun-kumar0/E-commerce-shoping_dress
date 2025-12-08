@@ -1,47 +1,42 @@
-/* ---------- PAGE CONTAINER ---------- */
-#selection {
-  width: 100%;
-  min-height: 100vh;
-  /* background: #f6f6f6; */
-  padding-top: 30px;
-  position: relative;
-  z-index: 1;
-  padding-top: 100px;
-}
 
-/* ---------- SIGN-IN BOX ---------- */
-#signin-container {
+
+/* ---------------- SIGN-IN PAGE ---------------- */
+
+#selection {
+  margin-top: 10rem;
+  width: 100%;
   display: flex;
   justify-content: center;
-  align-items: center;
-  padding: 40px 0;
-  z-index: 5;
-  position: relative;
+}
+
+#signin-container {
+  width: 100%;
+  display: flex;
+  justify-content: center;
 }
 
 #signin-box {
-  background: white;
-  width: 360px;
-  padding: 25px;
-  border-radius: 14px;
-  box-shadow: 0 0 15px rgba(0,0,0,0.2);
-  text-align: center;
+  width: 420px;
+  padding: 30px;
+  background: #f7f7f7;
+  border-radius: 10px;
+  box-shadow: 0px 0px 12px rgba(0, 0, 0, 0.2);
 }
 
 #signin-box h2 {
+  text-align: center;
   margin-bottom: 20px;
-  font-size: 26px;
+  font-size: 28px;
 }
 
+/* Inputs */
 #signin-box input {
-  width: 90%;
-  margin: 10px 0;
+  width: 100%;
   padding: 12px;
-  border: 1px solid #aaa;
-  border-radius: 8px;
+  margin: 8px 0;
   font-size: 16px;
-  z-index: 10;
-  position: relative;
+  border-radius: 6px;
+  border: 1px solid gray;
 }
 
 #signin-box button {
@@ -50,50 +45,52 @@
   margin-top: 10px;
   background: black;
   color: white;
-  border: none;
-  border-radius: 8px;
   font-size: 18px;
+  border: none;
+  border-radius: 6px;
   cursor: pointer;
 }
 
 #signin-box button:hover {
-  background: #333;
+  background: rgb(40, 40, 40);
 }
 
 #signin-box p {
-  margin-top: 10px;
+  margin-top: 12px;
+  text-align: center;
 }
 
-/* ---------- POPUP ---------- */
+#signin-box p a {
+  color: red;
+  text-decoration: none;
+}
+
+/* ---------------- POPUP ---------------- */
+
 .popup {
   position: fixed;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  background: rgba(0,0,0,0.55);
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  z-index: 999;
+  top: 30px;
+  right: 30px;
+  background: rgba(0, 0, 0, 0.65);
+  padding: 20px;
+  border-radius: 10px;
+  animation: popupAnimate 0.3s ease;
 }
 
 .popup-box {
   background: white;
-  padding: 30px;
-  width: 320px;
+  padding: 15px;
+  border-radius: 10px;
   text-align: center;
-  border-radius: 12px;
-  box-shadow: 0 0 10px rgba(0,0,0,0.3);
 }
 
-.popup-box h3 {
-  font-size: 24px;
-  margin-bottom: 10px;
+@keyframes popupAnimate {
+  from {
+    transform: translateY(-20px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
 }
-
-.popup-box p {
-  font-size: 18px;
-  margin: 5px 0;
-}
-

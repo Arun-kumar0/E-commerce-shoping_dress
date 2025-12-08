@@ -5,7 +5,7 @@ import "./Shopping.css";
 const products = {
   men: {
     tshirt: [
-      { id: 1, name: "Men T-Shirt", price: "₹499", img: "/image/shirt1.jpg" },
+      { id: 1, name: "Men T-Shirt", price: "₹499", img: "/image/Shirt1.jpg" },
       { id: 2, name: "Printed T-Shirt", price: "₹599", img: "/image/shirt2.jpg" },
       { id: 3, name: "Men T-Shirt", price: "₹550", img: "/image/shirt3.jpg"},
       { id: 4, name: "Men T-Shirt", price: "₹650", img: "/image/shirt4.jpg"},
@@ -75,10 +75,10 @@ const Shopping = () => {
                   <Link to="/">Home</Link>
                 </li >
                 <li className='middle'>
-                  <Link to="/Shopping">Shopping</Link>
+                  <Link to="/shopping">Shopping</Link>
                 </li>
                 <li className='middle'>
-                  <Link to="/About">About</Link>
+                  <Link to="/about">About</Link>
                 </li>
                 <li className='middle'>
                   <Link to="/contact">Contact Us</Link>

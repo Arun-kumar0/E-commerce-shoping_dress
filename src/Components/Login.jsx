@@ -33,8 +33,8 @@ const Login = () => {
 
       <ul id="about-middle">
         <li className="middle"><Link to="/">Home</Link></li>
-        <li className="middle"><Link to="/Shopping">Shopping</Link></li>
-        <li className="middle"><Link to="/About">About</Link></li>
+        <li className="middle"><Link to="/shopping">Shopping</Link></li>
+        <li className="middle"><Link to="/about">About</Link></li>
         <li className="middle"><Link to="/contact">Contact Us</Link></li>
       </ul>
 
